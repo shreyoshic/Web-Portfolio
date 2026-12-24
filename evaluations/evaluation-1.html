@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Shopping Cart Management System evaluation question, complete HTML, CSS and JavaScript source, and interactive bill.">
+    <title>Evaluation 1 | Shopping Cart Management System</title>
+    <link rel="stylesheet" href="evaluation-pages.css">
+    <script src="source-viewer.js" defer></script>
+    <script src="shopping-cart.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="../index.html" aria-label="Shreyoshi Chakraborty portfolio">SC<span>.</span></a>
+        <nav class="primary-navigation" aria-label="Page navigation">
+          <a href="../index.html#evaluations">All evaluations</a>
+          <a href="evaluation-2.html">Next: Library system</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-wrap">
+      <a class="back-link" href="../index.html#evaluations">← Back to portfolio evaluations</a>
+      <p class="eyebrow">Evaluation 01 · HTML, CSS &amp; JavaScript</p>
+      <h1>Shopping Cart Management System</h1>
+      <p class="page-lead">A browser-based shopping cart that accepts item details, calculates line totals, and produces an itemized bill in Indian rupees.</p>
+
+      <section class="content-panel assignment-brief" aria-labelledby="question-title">
+        <span class="brief-label">Problem statement</span>
+        <h2 id="question-title">Evaluation question</h2>
+        <p>Design and implement a Shopping Cart Management System using HTML, CSS, and JavaScript. The system must let a user enter an item name, unit price, and quantity; add items to a cart; display each item's unit price and line total; remove an item or clear the cart; and calculate the final bill total. Validate item names, positive prices, and whole-number quantities. Present prices in INR and do not apply unrequested taxes or discounts.</p>
+      </section>
+
+      <section class="content-panel" aria-labelledby="cart-demo-title">
+        <div class="demo-intro">
+          <div>
+            <span class="brief-label">Interactive output</span>
+            <h2 id="cart-demo-title">Build an itemized bill</h2>
+          </div>
+          <p>Enter item details below. The cart is held in this browser page and is not saved to a server.</p>
+        </div>
+        <form id="cart-form" class="form-grid">
+          <label for="item-name">Item name
+            <input id="item-name" name="itemName" type="text" maxlength="80" autocomplete="off" required>
+          </label>
+          <label for="item-price">Unit price (INR)
+            <input id="item-price" name="itemPrice" type="number" min="0.01" step="any" required>
+          </label>
+          <label for="item-quantity">Quantity
+            <input id="item-quantity" name="itemQuantity" type="number" min="1" step="1" required>
+          </label>
+          <button type="submit">Add item</button>
+        </form>
+        <p id="cart-feedback" class="feedback" role="status" aria-live="polite"></p>
+
+        <div class="demo-intro">
+          <h3>Bill details</h3>
+          <button id="clear-cart" class="button-secondary" type="button" disabled>Clear cart</button>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr><th scope="col">Item</th><th scope="col">Unit price</th><th scope="col">Quantity</th><th scope="col">Line total</th><th scope="col">Action</th></tr>
+            </thead>
+            <tbody id="cart-items">
+              <tr><td colspan="5">The cart is empty.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="total-row"><span>Bill total</span><output id="cart-total">₹0.00</output></p>
+      </section>
+
+      <section class="source-section" aria-labelledby="source-title">
+        <h2 id="source-title">Complete source code</h2>
+        <p>The complete page markup, stylesheet, and JavaScript used for this interactive example are included below.</p>
+        <details class="source-details">
+          <summary>evaluation-1.html</summary>
+          <pre><code data-source-url="evaluation-1.html">Loading source...</code></pre>
+        </details>
+        <details class="source-details">
+          <summary>evaluation-pages.css</summary>
+          <pre><code data-source-url="evaluation-pages.css">Loading source...</code></pre>
+        </details>
+        <details class="source-details">
+          <summary>shopping-cart.js</summary>
+          <pre><code data-source-url="shopping-cart.js">Loading source...</code></pre>
+        </details>
+      </section>
+    </main>
+
+    <footer class="site-footer">Shreyoshi Chakraborty · Academic portfolio · Evaluation 01</footer>
+  </body>
+</html>

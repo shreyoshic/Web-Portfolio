@@ -1,0 +1,12 @@
+{
+  "name": "library-management-system-evaluation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Express API for the portfolio's Library Management System evaluation",
+  "scripts": {
+    "start": "node library-server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

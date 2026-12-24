@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Library Management System evaluation question, Express source code, and interactive book table and search.">
+    <title>Evaluation 2 | Library Management System</title>
+    <link rel="stylesheet" href="evaluation-pages.css">
+    <script src="source-viewer.js" defer></script>
+    <script src="library-preview.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="../index.html" aria-label="Shreyoshi Chakraborty portfolio">SC<span>.</span></a>
+        <nav class="primary-navigation" aria-label="Page navigation">
+          <a href="../index.html#evaluations">All evaluations</a>
+          <a href="evaluation-1.html">Previous: Shopping cart</a>
+          <a href="evaluation-3.html">Next: Employee system</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-wrap">
+      <a class="back-link" href="../index.html#evaluations">← Back to portfolio evaluations</a>
+      <p class="eyebrow">Evaluation 02 · Node.js &amp; Express</p>
+      <h1>Library Management System</h1>
+      <p class="page-lead">A small book-record application with an Express JSON API, an interactive table, and title-or-author search.</p>
+
+      <section class="content-panel assignment-brief" aria-labelledby="question-title">
+        <span class="brief-label">Problem statement</span>
+        <h2 id="question-title">Evaluation question</h2>
+        <p>Develop a Library Management System using Node.js and Express. Provide a form to enter a book's title, author, and publication year; validate the details; store each accepted book record; and display the collection in a table. Implement an Express endpoint to add a book and another endpoint to list and search books by title or author without regard to letter case. Show clear feedback for invalid input and search results.</p>
+      </section>
+
+      <section class="content-panel" aria-labelledby="library-demo-title">
+        <div class="demo-intro">
+          <div>
+            <span class="brief-label">Interactive output</span>
+            <h2 id="library-demo-title">Book records</h2>
+          </div>
+          <p id="library-mode">Browser preview: records stay in this page session. Run the Express server below to use the API.</p>
+        </div>
+
+        <form id="book-form" class="form-grid">
+          <label for="book-title">Book title
+            <input id="book-title" name="title" type="text" maxlength="120" autocomplete="off" required>
+          </label>
+          <label for="book-author">Author
+            <input id="book-author" name="author" type="text" maxlength="100" autocomplete="off" required>
+          </label>
+          <label for="book-year">Publication year
+            <input id="book-year" name="publicationYear" type="number" min="1" step="1" required>
+          </label>
+          <button type="submit">Add book</button>
+        </form>
+        <p id="book-feedback" class="feedback" role="status" aria-live="polite"></p>
+
+        <form id="book-search-form" class="search-row">
+          <label for="book-search">Search by title or author
+            <input id="book-search" name="query" type="search" autocomplete="off">
+          </label>
+          <button type="submit">Search</button>
+          <button id="clear-book-search" class="button-secondary" type="button">Clear search</button>
+        </form>
+
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr><th scope="col">Book ID</th><th scope="col">Title</th><th scope="col">Author</th><th scope="col">Publication year</th></tr>
+            </thead>
+            <tbody id="book-rows">
+              <tr><td colspan="4">No book records have been added.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p id="book-count" class="feedback" aria-live="polite">0 books displayed.</p>
+      </section>
+
+      <section class="content-panel" aria-labelledby="run-title">
+        <span class="brief-label">Run the Express implementation</span>
+        <h2 id="run-title">Start the local API</h2>
+        <div class="run-instructions">
+          <p>From the portfolio project folder, run these commands in a terminal:</p>
+          <p><code>cd evaluations</code><br><code>npm install</code><br><code>npm start</code></p>
+          <p>Open <code>http://localhost:3000/evaluation-2.html?api=1</code>. This Express example keeps records in server memory; restarting the server clears them. The GitHub Pages preview uses browser memory because static hosting cannot run an Express server.</p>
+        </div>
+      </section>
+
+      <section class="source-section" aria-labelledby="source-title">
+        <h2 id="source-title">Complete source code</h2>
+        <p>Open each file to view the full page, interactive preview, Express server, and project dependency manifest.</p>
+        <details class="source-details">
+          <summary>evaluation-2.html</summary>
+          <pre><code data-source-url="evaluation-2.html">Loading source...</code></pre>
+        </details>
+        <details class="source-details">
+          <summary>evaluation-pages.css</summary>
+          <pre><code data-source-url="evaluation-pages.css">Loading source...</code></pre>
+        </details>
+        <details class="source-details">
+          <summary>library-preview.js</summary>
+          <pre><code data-source-url="library-preview.js">Loading source...</code></pre>
+        </details>
+        <details class="source-details">
+          <summary>library-server.js</summary>
+          <pre><code data-source-url="library-server.js">Loading source...</code></pre>
+        </details>
+        <details class="source-details">
+          <summary>package.json</summary>
+          <pre><code data-source-url="package.json">Loading source...</code></pre>
+        </details>
+      </section>
+    </main>
+
+    <footer class="site-footer">Shreyoshi Chakraborty · Academic portfolio · Evaluation 02</footer>
+  </body>
+</html>
