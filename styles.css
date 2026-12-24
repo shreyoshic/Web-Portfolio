@@ -711,6 +711,36 @@ h1 span,
   margin: 0;
 }
 
+.technology-list {
+  margin: 0;
+  font-size: 11px;
+}
+
+.technology-list > div {
+  display: grid;
+  grid-template-columns: minmax(105px, .7fr) 1.3fr;
+  gap: 12px;
+  padding: 7px 0;
+  border-top: 1px solid #ebe7e2;
+}
+
+.technology-list dt {
+  color: var(--muted);
+}
+
+.technology-list dd {
+  margin: 0;
+  color: #393431;
+  font-weight: 600;
+}
+
+.project-repository-link {
+  color: var(--accent-dark);
+  font-size: 12px;
+  font-weight: 700;
+  text-underline-offset: 4px;
+}
+
 .screenshot-placeholder {
   display: grid;
   min-height: 92px;
@@ -1320,6 +1350,10 @@ h1 span,
 
   .technical-doc-grid {
     grid-template-columns: 1fr;
+  }
+
+  .technology-list > div {
+    grid-template-columns: minmax(100px, .6fr) 1fr;
   }
 
   .evaluation-grid {
