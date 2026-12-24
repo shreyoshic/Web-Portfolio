@@ -742,6 +742,48 @@ h1 span,
   text-underline-offset: 4px;
 }
 
+.reflection-intro {
+  max-width: 78ch;
+  margin: 0 0 22px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.learning-outcomes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  border: 1px solid var(--line);
+  background: var(--line);
+}
+
+.learning-outcome {
+  min-width: 0;
+  padding: 22px;
+  background: var(--surface);
+}
+
+.outcome-number {
+  display: block;
+  margin-bottom: 9px;
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.learning-outcome h3 {
+  margin: 0 0 8px;
+  font-size: 19px;
+}
+
+.learning-outcome p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
 .technical-doc-item-wide {
   grid-column: 1 / -1;
 }
@@ -1369,6 +1411,10 @@ h1 span,
   }
 
   .module-list {
+    grid-template-columns: 1fr;
+  }
+
+  .learning-outcomes {
     grid-template-columns: 1fr;
   }
 
