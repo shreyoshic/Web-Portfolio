@@ -110,116 +110,547 @@
             </div>
           </div>
           <div class="course-intro">
-            <p class="lead">These notes introduce key ideas from web technologies. Each topic includes a short example and its expected browser or console output.</p>
+                <p class="lead">Choose a topic to review its purpose, core concepts, a complete example, and the expected output. The code samples are independent learning examples.</p>
           </div>
-          <div class="learning-grid">
-            <article class="learning-card">
-              <div class="learning-card-heading"><span class="learning-number">01</span><h3>HTML</h3></div>
-              <p>HTML uses elements to structure the content of a web page. Headings and paragraphs are examples of common content elements.</p>
-              <div class="code-example">
-                <span class="example-caption">Code</span>
-                <pre><code>&lt;h1&gt;Welcome to HTML&lt;/h1&gt;
-&lt;p&gt;A page is built from elements.&lt;/p&gt;</code></pre>
-              </div>
-              <div class="example-output">
-                <span class="example-caption">Browser output</span>
-                <div class="rendered-html-output"><h4>Welcome to HTML</h4><p>A page is built from elements.</p></div>
-              </div>
-            </article>
-            <article class="learning-card">
-              <div class="learning-card-heading"><span class="learning-number">02</span><h3>CSS</h3></div>
-              <p>CSS describes how HTML content should look, including its color, spacing, and typography.</p>
-              <div class="code-example">
-                <span class="example-caption">Code</span>
-                <pre><code>.notice {
-  color: #874b57;
-  font-weight: 600;
-}</code></pre>
-              </div>
-              <div class="example-output">
-                <span class="example-caption">Browser output</span>
-                <p class="rendered-css-output notice">This text uses the .notice style.</p>
-              </div>
-            </article>
-            <article class="learning-card">
-              <div class="learning-card-heading"><span class="learning-number">03</span><h3>JavaScript</h3></div>
-              <p>JavaScript adds behavior to web pages. This example stores a value and writes a message to the console.</p>
-              <div class="code-example">
-                <span class="example-caption">Code</span>
-                <pre><code>const topic = "JavaScript";
-console.log(`Learning ${topic}`);</code></pre>
-              </div>
-              <div class="example-output">
-                <span class="example-caption">Console output</span>
-                <pre class="output-text"><code>Learning JavaScript</code></pre>
-              </div>
-            </article>
-            <article class="learning-card">
-              <div class="learning-card-heading"><span class="learning-number">04</span><h3>Node.js</h3></div>
-              <p>Node.js runs JavaScript outside the browser. It can be used to execute scripts and build server-side applications.</p>
-              <div class="code-example">
-                <span class="example-caption">Code</span>
-                <pre><code>function greet(name) {
-  return `Hello, ${name}`;
+              <div class="learning-tabs" role="tablist" aria-label="Coursework topics" data-learning-tablist>
+                <button type="button" id="tab-html" role="tab" aria-controls="panel-html" aria-selected="true" tabindex="0" data-learning-tab>HTML</button>
+                <button type="button" id="tab-css" role="tab" aria-controls="panel-css" aria-selected="false" tabindex="-1" data-learning-tab>CSS</button>
+                <button type="button" id="tab-javascript" role="tab" aria-controls="panel-javascript" aria-selected="false" tabindex="-1" data-learning-tab>JavaScript</button>
+                <button type="button" id="tab-node" role="tab" aria-controls="panel-node" aria-selected="false" tabindex="-1" data-learning-tab>Node.js</button>
+                <button type="button" id="tab-express" role="tab" aria-controls="panel-express" aria-selected="false" tabindex="-1" data-learning-tab>Express</button>
+                <button type="button" id="tab-react" role="tab" aria-controls="panel-react" aria-selected="false" tabindex="-1" data-learning-tab>React</button>
+                <button type="button" id="tab-typescript" role="tab" aria-controls="panel-typescript" aria-selected="false" tabindex="-1" data-learning-tab>TypeScript</button>
+          </div>
+
+              <div class="learning-panels">
+                <section class="learning-panel" id="panel-html" role="tabpanel" aria-labelledby="tab-html" tabindex="0">
+                  <div class="lesson-header">
+                    <div>
+                      <span class="doc-label">Markup and document structure</span>
+                      <h3>HTML</h3>
+                      <p>HTML describes the meaning and structure of content in a web document. Elements are written with tags and can contain text, attributes, and other elements. Semantic elements such as <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, and <code>&lt;dl&gt;</code> make a page easier to understand and navigate.</p>
+                    </div>
+                    <aside class="lesson-concepts">
+                      <h4>Concepts in this example</h4>
+                      <ul><li>Document metadata</li><li>Semantic page regions</li><li>Headings and descriptive lists</li></ul>
+                    </aside>
+                  </div>
+                  <div class="lesson-example-grid">
+                    <article class="lesson-example">
+                      <h4>Complete page example</h4>
+                      <pre><code>&lt;!doctype html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Student profile&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;main&gt;
+    &lt;article&gt;
+      &lt;h1&gt;Student profile&lt;/h1&gt;
+      &lt;dl&gt;
+            &lt;dt&gt;Name&lt;/dt&gt;
+            &lt;dd&gt;Sample Student&lt;/dd&gt;
+            &lt;dt&gt;Programme&lt;/dt&gt;
+            &lt;dd&gt;Computer Science&lt;/dd&gt;
+      &lt;/dl&gt;
+    &lt;/article&gt;
+  &lt;/main&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                    </article>
+                    <article class="lesson-output">
+                      <h4>Browser output</h4>
+                      <div class="browser-output profile-preview">
+                        <h2>Student profile</h2>
+                        <dl><dt>Name</dt><dd>Sample Student</dd><dt>Programme</dt><dd>Computer Science</dd></dl>
+                      </div>
+                      <p class="output-note">The browser displays the heading and the two name/value pairs as structured page content.</p>
+                    </article>
+                  </div>
+                </section>
+
+                <section class="learning-panel" id="panel-css" role="tabpanel" aria-labelledby="tab-css" tabindex="0" hidden>
+                  <div class="lesson-header">
+                    <div>
+                      <span class="doc-label">Presentation and layout</span>
+                      <h3>CSS</h3>
+                      <p>CSS controls how HTML content is presented. Selectors identify elements to style, while declarations set properties such as spacing, color, borders, and type. Layout rules can adapt the same content to narrower screens.</p>
+                    </div>
+                    <aside class="lesson-concepts">
+                      <h4>Concepts in this example</h4>
+                      <ul><li>Class selectors</li><li>Box model and spacing</li><li>Responsive media queries</li></ul>
+                    </aside>
+                  </div>
+                  <div class="lesson-example-grid">
+                    <article class="lesson-example">
+                      <h4>Stylesheet example</h4>
+                      <pre><code>.profile-card {
+  max-width: 32rem;
+  margin: 1.5rem auto;
+  padding: 1.5rem;
+  border: 1px solid #d8d1cc;
+  background: #fffefa;
+  font-family: Arial, sans-serif;
 }
 
-console.log(greet("Node.js"));</code></pre>
-              </div>
-              <div class="example-output">
-                <span class="example-caption">Terminal output</span>
-                <pre class="output-text"><code>Hello, Node.js</code></pre>
-              </div>
-            </article>
-            <article class="learning-card">
-              <div class="learning-card-heading"><span class="learning-number">05</span><h3>Express</h3></div>
-              <p>Express is a framework for Node.js that provides a straightforward way to define HTTP routes and send responses.</p>
-              <div class="code-example">
-                <span class="example-caption">Code</span>
-                <pre><code>const express = require("express");
-const app = express();
+.profile-card h2 {
+  margin-top: 0;
+  color: #874b57;
+}
 
-app.get("/", (_req, res) =&gt; {
-  res.send("Hello from Express");
+.profile-card p {
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+
+@media (max-width: 480px) {
+  .profile-card {
+    margin: 1rem;
+    padding: 1rem;
+  }
+}</code></pre>
+                    </article>
+                    <article class="lesson-output">
+                      <h4>Rendered result</h4>
+                      <div class="browser-output">
+                        <article class="profile-preview-card">
+                          <h2>Profile card</h2>
+                          <p>The card has a border, spacing, and an accent heading. On a narrow screen, its margins and padding reduce.</p>
+                        </article>
+                      </div>
+                      <p class="output-note">The media query changes the card spacing when the viewport is 480 pixels wide or less.</p>
+                    </article>
+                  </div>
+                </section>
+
+                <section class="learning-panel" id="panel-javascript" role="tabpanel" aria-labelledby="tab-javascript" tabindex="0" hidden>
+                  <div class="lesson-header">
+                    <div>
+                      <span class="doc-label">Browser programming</span>
+                      <h3>JavaScript</h3>
+                      <p>JavaScript can read and transform data, respond to user actions, and update a page. Functions keep calculations reusable, while validation checks that input is suitable before processing it.</p>
+                    </div>
+                    <aside class="lesson-concepts">
+                      <h4>Concepts in this example</h4>
+                      <ul><li>Arrays and array methods</li><li>Functions and return values</li><li>Input validation and exceptions</li></ul>
+                    </aside>
+                  </div>
+                  <div class="lesson-example-grid">
+                    <article class="lesson-example">
+                      <h4>Marks average example</h4>
+                      <pre><code>const marks = [82, 91, 86];
+
+function calculateAverage(values) {
+  if (values.length === 0) {
+    throw new Error("At least one mark is required.");
+  }
+
+  const invalidMark = values.find(
+    (mark) =&gt; !Number.isInteger(mark) || mark &lt; 0 || mark &gt; 100
+  );
+
+  if (invalidMark !== undefined) {
+    throw new Error("Marks must be whole numbers from 0 to 100.");
+  }
+
+  const total = values.reduce((sum, mark) =&gt; sum + mark, 0);
+  return total / values.length;
+}
+
+try {
+  const average = calculateAverage(marks);
+  console.log(`Average: ${average.toFixed(2)}%`);
+} catch (error) {
+  console.error(error.message);
+}</code></pre>
+                    </article>
+                    <article class="lesson-output">
+                      <h4>Console output</h4>
+                      <pre class="console-output"><code>Average: 86.33%</code></pre>
+                      <p class="output-note">For an empty array or a mark outside the 0–100 range, the function throws an error and the <code>catch</code> block reports it.</p>
+                    </article>
+                  </div>
+                </section>
+
+                <section class="learning-panel" id="panel-node" role="tabpanel" aria-labelledby="tab-node" tabindex="0" hidden>
+                  <div class="lesson-header">
+                    <div>
+                      <span class="doc-label">JavaScript outside the browser</span>
+                      <h3>Node.js</h3>
+                      <p>Node.js runs JavaScript in a local or server environment. A Node.js program can process data, use modules, and perform file or network operations. This example searches an in-memory array of student records and summarizes one result.</p>
+                    </div>
+                    <aside class="lesson-concepts">
+                      <h4>Concepts in this example</h4>
+                      <ul><li>Objects and arrays</li><li>Array search and reduction</li><li>Handling a missing record</li></ul>
+                    </aside>
+                  </div>
+                  <div class="lesson-example-grid">
+                    <article class="lesson-example">
+                      <h4>Student lookup script</h4>
+                      <pre><code>const students = [
+  {
+    id: "DEMO-01",
+    name: "Sample Student",
+    semester: 3,
+    marks: [82, 91, 86],
+  },
+  {
+    id: "DEMO-02",
+    name: "Sample Student Two",
+    semester: 3,
+    marks: [74, 80, 77],
+  },
+];
+
+function findStudent(studentId) {
+  return students.find((student) =&gt; student.id === studentId);
+}
+
+function createSummary(student) {
+  const total = student.marks.reduce((sum, mark) =&gt; sum + mark, 0);
+  const average = total / student.marks.length;
+  return `${student.name}: ${total} total, ${average.toFixed(2)}% average`;
+}
+
+const student = findStudent("DEMO-01");
+if (!student) {
+  throw new Error("Student record was not found.");
+}
+
+console.log(createSummary(student));</code></pre>
+                    </article>
+                    <article class="lesson-output">
+                      <h4>Terminal output</h4>
+                      <pre class="console-output"><code>Sample Student: 259 total, 86.33% average</code></pre>
+                      <p class="output-note">This example uses in-memory sample data. It does not read from or write to a database.</p>
+                    </article>
+                  </div>
+                </section>
+
+                <section class="learning-panel" id="panel-express" role="tabpanel" aria-labelledby="tab-express" tabindex="0" hidden>
+                  <div class="lesson-header">
+                    <div>
+                      <span class="doc-label">HTTP routes and responses</span>
+                      <h3>Express</h3>
+                      <p>Express is a Node.js web framework. Routes connect HTTP methods and paths to request handlers. Middleware can parse JSON bodies, and a route can validate data before returning an HTTP response.</p>
+                    </div>
+                    <aside class="lesson-concepts">
+                      <h4>Concepts in this example</h4>
+                      <ul><li>Express application and JSON middleware</li><li>GET and POST routes</li><li>Validation and HTTP status codes</li></ul>
+                    </aside>
+                  </div>
+                  <div class="lesson-example-grid">
+                    <article class="lesson-example">
+                      <h4>Small in-memory API</h4>
+                      <pre><code>const express = require("express");
+const app = express();
+app.use(express.json());
+
+const students = [];
+
+app.get("/api/students", (_req, res) =&gt; {
+  res.json(students);
 });
 
-app.listen(3000);</code></pre>
-              </div>
-              <div class="example-output">
-                <span class="example-caption">GET / response</span>
-                <pre class="output-text"><code>Hello from Express</code></pre>
-              </div>
-            </article>
-            <article class="learning-card">
-              <div class="learning-card-heading"><span class="learning-number">06</span><h3>React</h3></div>
-              <p>React builds user interfaces from reusable components. This component describes a heading to render in the page.</p>
-              <div class="code-example">
-                <span class="example-caption">Code</span>
-                <pre><code>function Welcome() {
-  return &lt;h1&gt;Welcome to React&lt;/h1&gt;;
-}</code></pre>
-              </div>
-              <div class="example-output">
-                <span class="example-caption">Rendered output</span>
-                <div class="rendered-html-output"><h4>Welcome to React</h4></div>
-              </div>
-            </article>
-          </div>
+app.post("/api/students", (req, res) =&gt; {
+  const { id, name, marks } = req.body;
+  const validMarks =
+    Array.isArray(marks) &amp;&amp;
+    marks.length === 3 &amp;&amp;
+    marks.every(
+      (mark) =&gt; Number.isInteger(mark) &amp;&amp; mark &gt;= 0 &amp;&amp; mark &lt;= 100
+    );
 
-          <section class="self-learning-section" aria-labelledby="self-learning-title">
-            <div class="section-heading">
-              <p class="eyebrow">Independent learning</p>
-              <h3 id="self-learning-title">TypeScript</h3>
-            </div>
-            <div class="self-learning-card">
-              <p>As part of independent learning, we studied TypeScript. It extends JavaScript with type annotations and static checking, helping describe the values functions and variables are expected to use.</p>
-              <div class="self-learning-evaluation">
-                <span class="example-caption">Self-learning evaluation</span>
-                <h4>Question, code, and output</h4>
-                <p>Pending evaluation question.</p>
+  if (typeof id !== "string" || !id.trim() ||
+      typeof name !== "string" || !name.trim() || !validMarks) {
+    return res.status(400).json({ error: "Invalid student record." });
+  }
+
+  if (students.some((student) =&gt; student.id === id.trim())) {
+    return res.status(409).json({ error: "Student ID already exists." });
+  }
+
+  const student = { id: id.trim(), name: name.trim(), marks };
+  students.push(student);
+  return res.status(201).json(student);
+});
+
+app.listen(3000, () =&gt; {
+  console.log("Server listening on http://localhost:3000");
+});</code></pre>
+                    </article>
+                    <article class="lesson-output">
+                      <h4>Example request and response</h4>
+                      <p class="output-label">POST /api/students</p>
+                      <pre class="console-output"><code>HTTP 201 Created
+{
+  "id": "DEMO-01",
+  "name": "Sample Student",
+  "marks": [82, 91, 86]
+}</code></pre>
+                      <p class="output-note">This teaching example stores records in memory only. Data is lost when the Node.js process stops.</p>
+                    </article>
+                  </div>
+                </section>
+
+                <section class="learning-panel" id="panel-react" role="tabpanel" aria-labelledby="tab-react" tabindex="0" hidden>
+                  <div class="lesson-header">
+                    <div>
+                      <span class="doc-label">Component-based interfaces</span>
+                      <h3>React</h3>
+                      <p>React represents interface pieces as components. A component receives data through props and returns JSX describing what should appear. Rendering a collection with a stable key helps React track each item when the list changes.</p>
+                    </div>
+                    <aside class="lesson-concepts">
+                      <h4>Concepts in this example</h4>
+                      <ul><li>Reusable function components</li><li>Props and JSX</li><li>Rendering a list with keys</li></ul>
+                    </aside>
+                  </div>
+                  <div class="lesson-example-grid">
+                    <article class="lesson-example">
+                      <h4>Student results component</h4>
+                      <pre><code>function StudentResults({ students }) {
+  if (students.length === 0) {
+    return &lt;p&gt;No student results are available.&lt;/p&gt;;
+  }
+
+  return (
+    &lt;ul className="student-results"&gt;
+      {students.map((student) =&gt; {
+            const total = student.marks.reduce(
+              (sum, mark) =&gt; sum + mark,
+              0
+            );
+            const average = total / student.marks.length;
+
+            return (
+              &lt;li key={student.id}&gt;
+                &lt;strong&gt;{student.name}&lt;/strong&gt;
+                &lt;span&gt;Average: {average.toFixed(2)}%&lt;/span&gt;
+              &lt;/li&gt;
+            );
+      })}
+    &lt;/ul&gt;
+  );
+}</code></pre>
+                    </article>
+                    <article class="lesson-output">
+                      <h4>Rendered output</h4>
+                      <div class="browser-output">
+                        <ul class="react-preview-list">
+                          <li><strong>Sample Student</strong><span>Average: 86.33%</span></li>
+                          <li><strong>Sample Student Two</strong><span>Average: 77.00%</span></li>
+                        </ul>
+                      </div>
+                      <p class="output-note">The component calculates each average and renders one list item per student passed in its <code>students</code> prop.</p>
+                    </article>
+                  </div>
+                </section>
+
+                <section class="learning-panel" id="panel-typescript" role="tabpanel" aria-labelledby="tab-typescript" tabindex="0" hidden>
+                  <div class="lesson-header">
+                    <div>
+                      <span class="doc-label">Independent learning · TypeScript</span>
+                      <h3>Student Academic Performance and Progress Tracking System</h3>
+                      <p>Develop a TypeScript system that lets faculty manage student records, record examination marks, calculate grades, and generate performance reports. The implementation uses typed profiles, a fixed-length marks tuple, validation, and report functions. The sample grade boundaries are illustrative; replace them with the faculty’s official grading policy before using real results.</p>
+                    </div>
+                    <aside class="lesson-concepts">
+                      <h4>Requirements demonstrated</h4>
+                      <ul><li>Typed student objects and interfaces</li><li>Arrays and a fixed-length marks tuple</li><li>Grade calculation and reports</li><li>Validation and exception handling</li></ul>
+                    </aside>
+                  </div>
+
+                  <div class="interactive-demo">
+                    <div class="interactive-demo-heading">
+                      <div>
+                        <span class="doc-label">Interactive browser demo</span>
+                        <h4>Enter a student record</h4>
+                      </div>
+                      <p>Records stay in this page session; they are not saved to a server or database.</p>
+                    </div>
+                    <p class="grade-policy-note">Example grade bands: A ≥ 90, B ≥ 80, C ≥ 70, D ≥ 60, otherwise F. Confirm the official grading scale before interpreting grades.</p>
+                    <form id="performance-form" class="performance-form">
+                      <label>Student name
+                        <input id="student-name" name="studentName" type="text" maxlength="80" autocomplete="off" required>
+                      </label>
+                      <label>Student ID
+                        <input id="student-id" name="studentId" type="text" maxlength="30" autocomplete="off" required>
+                      </label>
+                      <label>Semester
+                        <input id="student-semester" name="semester" type="number" min="1" step="any" required>
+                      </label>
+                      <fieldset class="marks-fieldset">
+                        <legend>Examination marks (0–100)</legend>
+                        <label>Mathematics
+                          <input id="mark-mathematics" name="mathematics" type="number" step="any" required>
+                        </label>
+                        <label>Programming
+                          <input id="mark-programming" name="programming" type="number" step="any" required>
+                        </label>
+                        <label>Web Technologies
+                          <input id="mark-web" name="webTechnologies" type="number" step="any" required>
+                        </label>
+                      </fieldset>
+                      <button class="button button-primary" type="submit">Generate performance report</button>
+                    </form>
+                    <p id="performance-feedback" class="performance-feedback" role="alert" aria-live="polite"></p>
+                    <div id="performance-reports" class="performance-reports" aria-live="polite">
+                      <p class="demo-empty">Generated reports will appear here after a valid record is submitted.</p>
+                    </div>
+                  </div>
+
+                  <div class="typescript-source">
+                    <div class="interactive-demo-heading">
+                      <div>
+                        <span class="doc-label">Complete TypeScript source</span>
+                        <h4>Typed records, validation, grades, and report</h4>
+                      </div>
+                      <p>Save as <code>student-performance.ts</code>. Compile with <code>tsc student-performance.ts --target ES2017 --lib "ES2017,DOM"</code>, then run <code>node student-performance.js</code>.</p>
+                    </div>
+                    <pre><code>type SubjectMarks = [
+  mathematics: number,
+  programming: number,
+  webTechnologies: number
+];
+
+type Grade = "A" | "B" | "C" | "D" | "F";
+type SubjectMark = [subject: string, mark: number];
+
+interface StudentProfile {
+  id: string;
+  name: string;
+  semester: number;
+  marks: SubjectMarks;
+}
+
+interface AcademicReport {
+  studentId: string;
+  studentName: string;
+  semester: number;
+  marks: SubjectMark[];
+  total: number;
+  average: number;
+  grade: Grade;
+}
+
+const SUBJECTS = [
+  "Mathematics",
+  "Programming",
+  "Web Technologies",
+] as const;
+
+const studentRecords: StudentProfile[] = [];
+
+function validateStudent(
+  student: StudentProfile,
+  existingRecords: StudentProfile[]
+): void {
+  if (!student.id.trim()) {
+    throw new Error("Student ID is required.");
+  }
+  if (!student.name.trim()) {
+    throw new Error("Student name is required.");
+  }
+  if (!Number.isInteger(student.semester) || student.semester &lt; 1) {
+    throw new Error("Semester must be a positive whole number.");
+  }
+
+  const normalizedId = student.id.trim().toLowerCase();
+  const duplicate = existingRecords.some(
+    (record) =&gt; record.id.trim().toLowerCase() === normalizedId
+  );
+  if (duplicate) {
+    throw new Error("A student with this ID already exists.");
+  }
+
+  for (const mark of student.marks) {
+    if (!Number.isInteger(mark) || mark &lt; 0 || mark &gt; 100) {
+      throw new Error("Every mark must be a whole number from 0 to 100.");
+    }
+  }
+}
+
+function calculateGrade(average: number): Grade {
+  if (average &gt;= 90) return "A";
+  if (average &gt;= 80) return "B";
+  if (average &gt;= 70) return "C";
+  if (average &gt;= 60) return "D";
+  return "F";
+}
+
+function createReport(student: StudentProfile): AcademicReport {
+  const total = student.marks.reduce((sum, mark) =&gt; sum + mark, 0);
+  const average = total / student.marks.length;
+  const marks: SubjectMark[] = SUBJECTS.map(
+    (subject, index): SubjectMark =&gt; [subject, student.marks[index]]
+  );
+
+  return {
+    studentId: student.id,
+    studentName: student.name,
+    semester: student.semester,
+    marks,
+    total,
+    average,
+    grade: calculateGrade(average),
+  };
+}
+
+function addStudent(
+  student: StudentProfile,
+  existingRecords: StudentProfile[]
+): AcademicReport {
+  validateStudent(student, existingRecords);
+  existingRecords.push(student);
+  return createReport(student);
+}
+
+function formatReport(report: AcademicReport): string {
+  const subjectLines = report.marks
+    .map(([subject, mark]) =&gt; `${subject}: ${mark}`)
+    .join("\n");
+
+  return [
+    `Student: ${report.studentName} (${report.studentId})`,
+    `Semester: ${report.semester}`,
+    subjectLines,
+    `Total: ${report.total} / ${report.marks.length * 100}`,
+    `Average: ${report.average.toFixed(2)}%`,
+    `Grade: ${report.grade}`,
+  ].join("\n");
+}
+
+const sampleStudent: StudentProfile = {
+  id: "DEMO-01",
+  name: "Sample Student",
+  semester: 3,
+  marks: [82, 91, 86],
+};
+
+try {
+  const report = addStudent(sampleStudent, studentRecords);
+  console.log(formatReport(report));
+} catch (error: unknown) {
+  const message =
+    error instanceof Error ? error.message : "Unable to process the record.";
+  console.error(`Record rejected: ${message}`);
+}</code></pre>
+                    <div class="lesson-output typescript-output">
+                      <h4>Sample console output</h4>
+                      <pre class="console-output"><code>Student: Sample Student (DEMO-01)
+Semester: 3
+Mathematics: 82
+Programming: 91
+Web Technologies: 86
+Total: 259 / 300
+Average: 86.33%
+Grade: B</code></pre>
+                    </div>
+                    <p class="implementation-note">The interactive form runs the same validation and reporting flow in browser JavaScript. Browsers do not execute TypeScript directly; the complete TypeScript implementation is shown above.</p>
+                  </div>
+                </section>
               </div>
             </div>
-          </section>
-        </div>
       </section>
 
       <section class="section section-tint" id="evaluations" aria-labelledby="evaluations-title">
