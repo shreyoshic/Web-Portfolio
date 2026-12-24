@@ -251,17 +251,22 @@ h1 span,
   background: var(--surface);
 }
 
-.monogram {
+.web-illustration {
   display: grid;
   width: 70px;
   height: 70px;
   place-items: center;
   margin-bottom: 28px;
   border: 1px solid #d8c6c8;
-  border-radius: 50%;
+  border-radius: 12px;
+  background: #faf7f5;
   color: var(--accent);
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 25px;
+}
+
+.web-illustration svg {
+  display: block;
+  width: 52px;
+  height: 52px;
 }
 
 .identity-label,
@@ -1303,7 +1308,7 @@ h1 span,
     padding: 20px;
   }
 
-  .monogram {
+  .web-illustration {
     grid-row: span 4;
     margin-bottom: 0;
   }
