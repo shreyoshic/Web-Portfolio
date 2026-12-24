@@ -315,8 +315,7 @@ h1 span,
   margin-bottom: 32px;
 }
 
-.section-heading h2,
-.contact-inner h2 {
+.section-heading h2 {
   margin-bottom: 0;
   font-size: clamp(37px, 5vw, 53px);
   letter-spacing: -.045em;
@@ -333,6 +332,24 @@ h1 span,
 .heading-aside {
   max-width: 34ch;
   margin-bottom: 5px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.evaluation-card {
+  padding: clamp(20px, 4vw, 30px);
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.evaluation-card h3 {
+  margin-bottom: 8px;
+  font-size: 22px;
+}
+
+.evaluation-card p {
+  max-width: 70ch;
+  margin-bottom: 0;
   color: var(--muted);
   font-size: 13px;
 }
@@ -720,84 +737,6 @@ h1 span,
   font-size: 10px;
 }
 
-.beyond-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 35px;
-}
-
-.beyond-block {
-  padding-top: 19px;
-  border-top: 1px solid var(--line);
-}
-
-.beyond-label {
-  color: var(--accent);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-}
-
-.beyond-block h3 {
-  margin: 13px 0 8px;
-  font-size: 22px;
-}
-
-.beyond-block p {
-  max-width: 55ch;
-  margin-bottom: 10px;
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.contact-section {
-  padding-block: 64px;
-  background: #e9e5e0;
-  scroll-margin-top: 72px;
-}
-
-.contact-inner {
-  display: grid;
-  grid-template-columns: 1fr minmax(220px, .6fr);
-  align-items: center;
-  gap: 60px;
-}
-
-.contact-inner .eyebrow {
-  margin-bottom: 12px;
-}
-
-.contact-copy {
-  max-width: 45ch;
-  margin: 13px 0 0;
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.contact-links {
-  display: grid;
-  gap: 0;
-}
-
-.contact-links p {
-  display: grid;
-  grid-template-columns: 78px 1fr;
-  gap: 12px;
-  margin: 0;
-  padding-block: 10px;
-  border-bottom: 1px solid #d1cbc5;
-  font-size: 12px;
-}
-
-.contact-links p span {
-  color: var(--muted);
-}
-
-.contact-links strong {
-  font-weight: 600;
-}
-
 .site-footer {
   padding-block: 19px;
   background: var(--paper);
@@ -1001,15 +940,6 @@ h1 span,
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .beyond-grid {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-
-  .contact-inner {
-    grid-template-columns: 1fr;
-    gap: 25px;
-  }
 }
 
 @media (max-width: 420px) {
@@ -1056,10 +986,6 @@ h1 span,
 
   .project-doc-panel-wide {
     grid-column: auto;
-  }
-
-  .contact-links p {
-    grid-template-columns: 62px 1fr;
   }
 
   .footer-inner {
