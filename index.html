@@ -103,42 +103,122 @@
 
       <section class="section section-tint" id="coursework" aria-labelledby="coursework-title">
         <div class="section-wrap">
-          <div class="section-heading section-heading-row">
+          <div class="section-heading">
             <div>
-              <p class="eyebrow">03 / Academic activities</p>
-              <h2 id="coursework-title">Learning record</h2>
+              <p class="eyebrow">03 / Coursework</p>
+              <h2 id="coursework-title">Web technologies</h2>
             </div>
-            <p class="heading-aside">Keep concepts studied, practical work completed, coursework assignments and independent learning distinct.</p>
           </div>
           <div class="course-intro">
-            <p class="lead">Use this section to record academic and practical development accurately. Specific courses, completed exercises, assignments and independent learning activities have not yet been provided.</p>
+            <p class="lead">These notes introduce key ideas from web technologies. Each topic includes a short example and its expected browser or console output.</p>
           </div>
-          <div class="course-grid">
-            <article class="course-item">
-              <span class="course-index">01</span>
-              <h3>Concepts studied</h3>
-              <p class="completion-note">Add subjects and concepts covered in your courses.</p>
-              <span class="course-task">Concepts and coursework topics</span>
+          <div class="learning-grid">
+            <article class="learning-card">
+              <div class="learning-card-heading"><span class="learning-number">01</span><h3>HTML</h3></div>
+              <p>HTML uses elements to structure the content of a web page. Headings and paragraphs are examples of common content elements.</p>
+              <div class="code-example">
+                <span class="example-caption">Code</span>
+                <pre><code>&lt;h1&gt;Welcome to HTML&lt;/h1&gt;
+&lt;p&gt;A page is built from elements.&lt;/p&gt;</code></pre>
+              </div>
+              <div class="example-output">
+                <span class="example-caption">Browser output</span>
+                <div class="rendered-html-output"><h4>Welcome to HTML</h4><p>A page is built from elements.</p></div>
+              </div>
             </article>
-            <article class="course-item">
-              <span class="course-index">02</span>
-              <h3>Practical exercises</h3>
-              <p class="completion-note">List only exercises you completed and what you practiced.</p>
-              <span class="course-task">Completed practical work</span>
+            <article class="learning-card">
+              <div class="learning-card-heading"><span class="learning-number">02</span><h3>CSS</h3></div>
+              <p>CSS describes how HTML content should look, including its color, spacing, and typography.</p>
+              <div class="code-example">
+                <span class="example-caption">Code</span>
+                <pre><code>.notice {
+  color: #874b57;
+  font-weight: 600;
+}</code></pre>
+              </div>
+              <div class="example-output">
+                <span class="example-caption">Browser output</span>
+                <p class="rendered-css-output notice">This text uses the .notice style.</p>
+              </div>
             </article>
-            <article class="course-item">
-              <span class="course-index">03</span>
-              <h3>Assignments</h3>
-              <p class="completion-note">Add assignment titles, objectives and deliverables when available.</p>
-              <span class="course-task">Coursework submissions</span>
+            <article class="learning-card">
+              <div class="learning-card-heading"><span class="learning-number">03</span><h3>JavaScript</h3></div>
+              <p>JavaScript adds behavior to web pages. This example stores a value and writes a message to the console.</p>
+              <div class="code-example">
+                <span class="example-caption">Code</span>
+                <pre><code>const topic = "JavaScript";
+console.log(`Learning ${topic}`);</code></pre>
+              </div>
+              <div class="example-output">
+                <span class="example-caption">Console output</span>
+                <pre class="output-text"><code>Learning JavaScript</code></pre>
+              </div>
             </article>
-            <article class="course-item">
-              <span class="course-index">04</span>
-              <h3>Independent learning</h3>
-              <p class="completion-note">Add topics or activities pursued outside formal coursework.</p>
-              <span class="course-task">Self-directed learning</span>
+            <article class="learning-card">
+              <div class="learning-card-heading"><span class="learning-number">04</span><h3>Node.js</h3></div>
+              <p>Node.js runs JavaScript outside the browser. It can be used to execute scripts and build server-side applications.</p>
+              <div class="code-example">
+                <span class="example-caption">Code</span>
+                <pre><code>function greet(name) {
+  return `Hello, ${name}`;
+}
+
+console.log(greet("Node.js"));</code></pre>
+              </div>
+              <div class="example-output">
+                <span class="example-caption">Terminal output</span>
+                <pre class="output-text"><code>Hello, Node.js</code></pre>
+              </div>
+            </article>
+            <article class="learning-card">
+              <div class="learning-card-heading"><span class="learning-number">05</span><h3>Express</h3></div>
+              <p>Express is a framework for Node.js that provides a straightforward way to define HTTP routes and send responses.</p>
+              <div class="code-example">
+                <span class="example-caption">Code</span>
+                <pre><code>const express = require("express");
+const app = express();
+
+app.get("/", (_req, res) =&gt; {
+  res.send("Hello from Express");
+});
+
+app.listen(3000);</code></pre>
+              </div>
+              <div class="example-output">
+                <span class="example-caption">GET / response</span>
+                <pre class="output-text"><code>Hello from Express</code></pre>
+              </div>
+            </article>
+            <article class="learning-card">
+              <div class="learning-card-heading"><span class="learning-number">06</span><h3>React</h3></div>
+              <p>React builds user interfaces from reusable components. This component describes a heading to render in the page.</p>
+              <div class="code-example">
+                <span class="example-caption">Code</span>
+                <pre><code>function Welcome() {
+  return &lt;h1&gt;Welcome to React&lt;/h1&gt;;
+}</code></pre>
+              </div>
+              <div class="example-output">
+                <span class="example-caption">Rendered output</span>
+                <div class="rendered-html-output"><h4>Welcome to React</h4></div>
+              </div>
             </article>
           </div>
+
+          <section class="self-learning-section" aria-labelledby="self-learning-title">
+            <div class="section-heading">
+              <p class="eyebrow">Independent learning</p>
+              <h3 id="self-learning-title">TypeScript</h3>
+            </div>
+            <div class="self-learning-card">
+              <p>As part of independent learning, we studied TypeScript. It extends JavaScript with type annotations and static checking, helping describe the values functions and variables are expected to use.</p>
+              <div class="self-learning-evaluation">
+                <span class="example-caption">Self-learning evaluation</span>
+                <h4>Question, code, and output</h4>
+                <p>Pending evaluation question.</p>
+              </div>
+            </div>
+          </section>
         </div>
       </section>
 

@@ -409,17 +409,12 @@ h1 span,
   font-weight: 500;
 }
 
-.skills-grid,
-.course-grid {
+.skills-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1px;
   border: 1px solid var(--line);
   background: var(--line);
-}
-
-.skills-grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .skill-group {
@@ -428,8 +423,7 @@ h1 span,
   background: var(--paper);
 }
 
-.skill-number,
-.course-index {
+.skill-number {
   display: block;
   margin-bottom: 20px;
   color: var(--accent);
@@ -438,14 +432,12 @@ h1 span,
   letter-spacing: .12em;
 }
 
-.skill-group h3,
-.course-item h3 {
+.skill-group h3 {
   margin-bottom: 8px;
   font-size: 19px;
 }
 
-.skill-group p,
-.course-item p {
+.skill-group p {
   margin-bottom: 11px;
   color: #46413d;
   font-size: 13px;
@@ -706,35 +698,159 @@ h1 span,
   font-size: 19px;
 }
 
-.course-grid {
+.learning-grid {
+  display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
 }
 
-.course-item {
-  min-height: 188px;
-  padding: 20px;
-  background: var(--tint);
+.learning-card {
+  min-width: 0;
+  padding: 21px;
+  border: 1px solid var(--line);
+  background: var(--surface);
 }
 
-.course-index {
-  margin-bottom: 15px;
+.learning-card-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 8px;
 }
 
-.course-item h3 {
-  margin-bottom: 5px;
+.learning-number {
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .12em;
 }
 
-.course-item p {
-  min-height: 40px;
+.learning-card h3 {
+  margin: 0;
+  font-size: 23px;
+}
+
+.learning-card > p {
+  min-height: 61px;
+  margin-bottom: 16px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.code-example {
   margin-bottom: 12px;
 }
 
-.course-task {
+.example-caption {
   display: block;
-  padding-top: 10px;
-  border-top: 1px solid #d8d2cc;
-  color: #756d67;
-  font-size: 10px;
+  margin-bottom: 6px;
+  color: var(--accent);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.code-example pre,
+.example-output .output-text {
+  margin: 0;
+  padding: 12px;
+  overflow: auto;
+  background: #292725;
+  color: #f5f1ec;
+  font: 11px/1.6 Consolas, "Courier New", monospace;
+  tab-size: 2;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.example-output {
+  padding: 11px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.example-output .example-caption {
+  margin-bottom: 5px;
+}
+
+.rendered-html-output h4 {
+  margin: 0 0 4px;
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.rendered-html-output p,
+.example-output .output-text {
+  margin: 0;
+  color: #514a46;
+  font-size: 12px;
+}
+
+.example-output .output-text {
+  padding: 0;
+  background: transparent;
+  font-family: Consolas, "Courier New", monospace;
+  white-space: pre-wrap;
+}
+
+.example-output .rendered-css-output {
+  margin: 0;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.self-learning-section {
+  margin-top: 36px;
+  padding-top: 30px;
+  border-top: 1px solid var(--line);
+}
+
+.self-learning-section .section-heading {
+  margin-bottom: 18px;
+}
+
+.self-learning-section .section-heading h3 {
+  margin: 0;
+  font-size: 29px;
+}
+
+.self-learning-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, .75fr);
+  align-items: start;
+  gap: 22px;
+  padding: 21px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.self-learning-card > p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.self-learning-evaluation {
+  padding: 15px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.self-learning-evaluation h4 {
+  margin: 0 0 5px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.self-learning-evaluation p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
 }
 
 .site-footer {
@@ -936,8 +1052,12 @@ h1 span,
     grid-template-columns: 1fr;
   }
 
-  .course-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .learning-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .self-learning-card {
+    grid-template-columns: 1fr;
   }
 
 }
@@ -962,18 +1082,12 @@ h1 span,
     gap: 12px;
   }
 
-  .skills-grid,
-  .course-grid {
+  .skills-grid {
     grid-template-columns: 1fr;
   }
 
-  .skill-group,
-  .course-item {
+  .skill-group {
     min-height: auto;
-  }
-
-  .course-item p {
-    min-height: 0;
   }
 
   .project-topline {
