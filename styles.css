@@ -401,6 +401,10 @@ h1 span,
   background: var(--line);
 }
 
+.skills-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .skill-group {
   min-height: 178px;
   padding: 20px 21px;
@@ -429,15 +433,6 @@ h1 span,
   color: #46413d;
   font-size: 13px;
   line-height: 1.55;
-}
-
-.skill-context {
-  color: #827a74;
-  font-size: 10px;
-}
-
-.skill-group-note .completion-note {
-  color: #665c56;
 }
 
 .project-card {
