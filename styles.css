@@ -707,10 +707,6 @@ h1 span,
   background: var(--surface);
 }
 
-.technical-doc-item .completion-note {
-  margin: 0;
-}
-
 .technology-list {
   margin: 0;
   font-size: 11px;
@@ -741,16 +737,39 @@ h1 span,
   text-underline-offset: 4px;
 }
 
-.screenshot-placeholder {
+.technical-doc-item-wide {
+  grid-column: 1 / -1;
+}
+
+.screenshot-gallery {
   display: grid;
-  min-height: 92px;
-  place-items: center;
-  padding: 14px;
-  border: 1px dashed #bdb4ad;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 15px;
+}
+
+.screenshot-figure {
+  min-width: 0;
+  margin: 0;
+  border: 1px solid var(--line);
   background: var(--paper);
+}
+
+.screenshot-figure a {
+  display: block;
+  background: #e8e4de;
+}
+
+.screenshot-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.screenshot-figure figcaption {
+  padding: 9px 11px;
   color: var(--muted);
   font-size: 11px;
-  text-align: center;
 }
 
 .course-intro {
@@ -1441,6 +1460,10 @@ h1 span,
 
   .project-doc-panel-wide {
     grid-column: auto;
+  }
+
+  .screenshot-gallery {
+    grid-template-columns: 1fr;
   }
 
   .footer-inner {
